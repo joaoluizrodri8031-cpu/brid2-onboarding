@@ -8,7 +8,21 @@ As imagens estão em `imagens/` e a estrutura em `dados/onboarding.json`.
 
 ![Fluxo em atos](imagens/1-fluxo-em-atos.png)
 
-## Fluxo em atos
+## Outros processos
+
+| Processo | Página | Onde a IA entra |
+|---|---|---|
+| Onboarding de clientes | https://joaoluizrodri8031-cpu.github.io/brid2-onboarding/ | Ficha do cliente, pesquisa, SWOT, estratégia, calendário e legendas |
+| Sites e landing pages | https://joaoluizrodri8031-cpu.github.io/brid2-onboarding/sites/ | Organiza o conteúdo, cria o layout e desenvolve a página |
+| Tráfego pago | https://joaoluizrodri8031-cpu.github.io/brid2-onboarding/trafego/ | Gera, refina e renova os públicos |
+
+Cada página tem as mesmas três telas (fluxo em atos, mapa de tarefas e hierarquia de agentes). Estrutura em `dados/sites.json` e `dados/trafego.json`; imagens em `imagens/sites-*.png` e `imagens/trafego-*.png`.
+
+![Sites e landing pages](imagens/sites-fluxo.png)
+
+![Tráfego pago](imagens/trafego-fluxo.png)
+
+## Fluxo em atos (onboarding)
 
 Cada ato só avança quando o **Revisor** confere o portão no fim dele.
 

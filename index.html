@@ -3,85 +3,87 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Onboarding de clientes — Brid2 · Mapa mental</title>
+  <title>Onboarding de clientes — Brid2</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root { --paper:#f3f8f8; --ink:#0b3b45; --muted:#3f5f66; --accent:#0b7f76; --blue:#1a62a6; }
-    body { font-family:'Inter',system-ui,sans-serif; background:var(--paper); color:var(--ink); min-height:100vh; display:flex; align-items:center; justify-content:center; padding:3rem 2rem; }
-    .frame { max-width:1440px; width:100%; }
+    body { font-family:'Inter',system-ui,sans-serif; background:var(--paper); color:var(--ink); min-height:100vh; padding:2.5rem 2rem 3rem; }
+    .frame { max-width:1440px; margin:0 auto; }
+    .procs { display:flex; flex-wrap:wrap; gap:4px 20px; margin-bottom:1.75rem; padding-bottom:0.9rem; border-bottom:1px solid rgba(11,59,69,0.14); align-items:baseline; }
+    .procs strong { font-weight:800; margin-right:8px; }
+    .procs a { font-size:0.9rem; font-weight:600; color:var(--muted); text-decoration:none; padding:6px 0; border-bottom:2px solid transparent; }
+    .procs a[aria-current="page"] { color:var(--ink); border-bottom-color:var(--accent); }
     .eyebrow { font-family:'Geist Mono',ui-monospace,monospace; font-size:0.66rem; font-weight:500; letter-spacing:0.18em; text-transform:uppercase; color:var(--blue); margin-bottom:0.5rem; }
     h1 { font-weight:800; font-size:clamp(1.5rem,2.4vw + 0.75rem,2rem); letter-spacing:-0.02em; line-height:1.15; margin-bottom:0.5rem; }
-    .lede { font-size:0.9rem; color:var(--muted); margin-bottom:1.5rem; max-width:70ch; }
-    .diagram-container { width:100%; overflow-x:auto; }
-    svg { width:100%; min-width:1440px; display:block; }
-    @media print { .diagram-container { overflow-x:visible; } svg { min-width:0; } }
-      .tabs { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:1.75rem; }
+    .lede { font-size:0.9rem; color:var(--muted); margin-bottom:1.5rem; max-width:75ch; }
+    .tabs { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:1.75rem; }
     .tabs a { font:600 0.85rem 'Inter',sans-serif; color:var(--muted); text-decoration:none; padding:0.6rem 1rem; border:1px solid rgba(11,59,69,0.18); border-radius:6px; min-height:44px; display:inline-flex; align-items:center; }
     .tabs a[aria-current="page"] { background:var(--ink); color:#fff; border-color:var(--ink); }
     .js section.view { display:none; } .js section.view.on { display:block; }
     section.view + section.view { margin-top:3rem; }
+    .diagram-container { width:100%; overflow-x:auto; }
+    svg { width:100%; min-width:1440px; display:block; }
+    @media print { .diagram-container { overflow-x:visible; } svg { min-width:0; } }
   </style>
 </head>
 <body>
   <div class="frame">
-    <p class="eyebrow">Brid2 · Mapa mental do onboarding</p>
+    <nav class="procs"><strong>Brid2 · Processos</strong><a href="./" aria-current="page">Onboarding de clientes</a><a href="./sites/">Sites e landing pages</a><a href="./trafego/">Tráfego pago</a></nav>
+    <p class="eyebrow">Onboarding de clientes</p>
     <nav class="tabs">
       <a href="#fluxo" data-v="fluxo">1 · Fluxo em atos</a>
       <a href="#etapas" data-v="etapas">2 · Mapa de tarefas</a>
       <a href="#agentes" data-v="agentes">3 · Hierarquia de agentes</a>
     </nav>
     <section class="view" id="fluxo">
-      <h1>Onboarding em seis atos</h1>
-      <p class="lede">Leia da esquerda para a direita e de cima para baixo: cada ato tem seus passos em ordem, com o responsável de cada um. Um ato só termina quando o Revisor confere o portão no fim da coluna; aí o fluxo segue para o próximo.</p>
+      <h1>Onboarding de clientes em 6 atos</h1>
+      <p class="lede">Leia da esquerda para a direita e de cima para baixo: cada ato tem seus passos em ordem, com o responsável de cada um. Um ato só termina quando o Revisor confere o portão no fim da coluna; aí o fluxo segue para o próximo. </p>
       <div class="diagram-container">
-    <svg viewBox="0 0 1440 708" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="onboarding-fluxo-atos-title onboarding-fluxo-atos-desc">
-      <title id="onboarding-fluxo-atos-title">Onboarding em seis atos — Brid2</title>
-      <desc id="onboarding-fluxo-atos-desc">Fluxo do onboarding de clientes do Brid2 em seis atos sequenciais, cada um com seus passos em ordem, o responsável de cada passo e um portão conferido pelo revisor antes de seguir ao próximo ato.</desc>
-      <defs>
-        <pattern id="onboarding-fluxo-atos-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="rgba(11,59,69,0.10)"/></pattern>
-        <marker id="flow-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="context-stroke" stroke-width="1.6"/></marker>
-      </defs>
+    <svg viewBox="0 0 1440 708" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="onboarding-fluxo-title onboarding-fluxo-desc">
+      <title id="onboarding-fluxo-title">Onboarding de clientes em 6 atos — Brid2</title>
+      <desc id="onboarding-fluxo-desc">Fluxo de onboarding de clientes da Brid2 em atos sequenciais, cada um com seus passos em ordem, o responsável de cada passo e um portão conferido pelo revisor antes de seguir ao próximo ato.</desc>
+      <defs><pattern id="onboarding-fluxo-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="rgba(11,59,69,0.10)"/></pattern><marker id="onboarding-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="context-stroke" stroke-width="1.6"/></marker></defs>
       <rect width="100%" height="100%" fill="#f3f8f8"/>
-      <rect width="100%" height="100%" fill="url(#onboarding-fluxo-atos-dots)" opacity="0.55"/>
-      <path d="M150,88 L150,118" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M150,172 L150,190" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M150,244 L150,262" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M150,316 L150,334" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M150,388 L150,406" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M150,460 L150,558" fill="none" stroke="#1a62a6" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M250,592 L256,592 Q264,592 264,584 L264,64 Q264,56 272,56 L276,56" fill="none" stroke="#0b3b45" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M378,88 L378,118" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M378,172 L378,190" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M378,244 L378,262" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M378,316 L378,334" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M378,388 L378,558" fill="none" stroke="#1a62a6" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M478,592 L484,592 Q492,592 492,584 L492,64 Q492,56 500,56 L504,56" fill="none" stroke="#0b3b45" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M606,88 L606,118" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M606,172 L606,190" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M606,244 L606,262" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M606,316 L606,334" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M606,388 L606,558" fill="none" stroke="#1a62a6" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M706,592 L712,592 Q720,592 720,584 L720,64 Q720,56 728,56 L732,56" fill="none" stroke="#0b3b45" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M834,88 L834,118" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M834,172 L834,190" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M834,244 L834,262" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M834,316 L834,334" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M834,388 L834,406" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M834,460 L834,478" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M834,532 L834,558" fill="none" stroke="#1a62a6" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M934,592 L940,592 Q948,592 948,584 L948,64 Q948,56 956,56 L960,56" fill="none" stroke="#0b3b45" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M1062,88 L1062,118" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M1062,172 L1062,190" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M1062,244 L1062,262" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M1062,316 L1062,334" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M1062,388 L1062,558" fill="none" stroke="#1a62a6" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M1162,592 L1168,592 Q1176,592 1176,584 L1176,64 Q1176,56 1184,56 L1188,56" fill="none" stroke="#0b3b45" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M1290,88 L1290,118" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M1290,172 L1290,190" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M1290,244 L1290,262" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M1290,316 L1290,334" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
-      <path d="M1290,388 L1290,558" fill="none" stroke="#1a62a6" stroke-width="1.25" marker-end="url(#flow-arrow)"/>
+      <rect width="100%" height="100%" fill="url(#onboarding-fluxo-dots)" opacity="0.55"/>
+      <path d="M150,88 L150,118" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M150,172 L150,190" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M150,244 L150,262" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M150,316 L150,334" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M150,388 L150,406" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M150,460 L150,558" fill="none" stroke="#1a62a6" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M250,592 L256,592 Q264,592 264,584 L264,64 Q264,56 272,56 L276,56" fill="none" stroke="#0b3b45" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M378,88 L378,118" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M378,172 L378,190" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M378,244 L378,262" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M378,316 L378,334" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M378,388 L378,558" fill="none" stroke="#1a62a6" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M478,592 L484,592 Q492,592 492,584 L492,64 Q492,56 500,56 L504,56" fill="none" stroke="#0b3b45" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M606,88 L606,118" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M606,172 L606,190" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M606,244 L606,262" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M606,316 L606,334" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M606,388 L606,558" fill="none" stroke="#1a62a6" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M706,592 L712,592 Q720,592 720,584 L720,64 Q720,56 728,56 L732,56" fill="none" stroke="#0b3b45" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M834,88 L834,118" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M834,172 L834,190" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M834,244 L834,262" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M834,316 L834,334" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M834,388 L834,406" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M834,460 L834,478" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M834,532 L834,558" fill="none" stroke="#1a62a6" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M934,592 L940,592 Q948,592 948,584 L948,64 Q948,56 956,56 L960,56" fill="none" stroke="#0b3b45" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M1062,88 L1062,118" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M1062,172 L1062,190" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M1062,244 L1062,262" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M1062,316 L1062,334" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M1062,388 L1062,558" fill="none" stroke="#1a62a6" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M1162,592 L1168,592 Q1176,592 1176,584 L1176,64 Q1176,56 1184,56 L1188,56" fill="none" stroke="#0b3b45" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M1290,88 L1290,118" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M1290,172 L1290,190" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M1290,244 L1290,262" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M1290,316 L1290,334" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
+      <path d="M1290,388 L1290,558" fill="none" stroke="#1a62a6" stroke-width="1.25" marker-end="url(#onboarding-arrow)"/>
       <rect x="50" y="24" width="200" height="64" rx="6" fill="#0b3b45"/>
       <text x="150" y="48" fill="#9fe3dc" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.16em">ATO 1</text>
       <text x="150" y="70" fill="#ffffff" font-size="15" font-weight="700" font-family="'Inter', sans-serif" text-anchor="middle">Fechamento</text>
@@ -230,31 +232,27 @@
       <text x="50" y="684" fill="#3f5f66" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGENDA</text>
       <rect x="150" y="674" width="28" height="14" rx="3" fill="#ffffff" stroke="#0b3b45" stroke-width="1"/>
       <text x="186" y="685" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Cliente</text>
-      <rect x="268" y="674" width="28" height="14" rx="3" fill="#ffffff" stroke="#1a62a6" stroke-width="1"/>
-      <text x="304" y="685" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Equipe · gestor de projeto, tráfego ou designer</text>
-      <rect x="626" y="674" width="28" height="14" rx="3" fill="rgba(11,59,69,0.06)" stroke="#3f5f66" stroke-width="1"/>
-      <text x="662" y="685" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Agente executor</text>
-      <rect x="792" y="674" width="28" height="14" rx="3" fill="rgba(11,127,118,0.12)" stroke="#0b7f76" stroke-width="1"/>
-      <text x="828" y="685" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Ficha do cliente · base dos próximos atos</text>
-      <rect x="1114" y="674" width="28" height="14" rx="3" fill="#ffffff" stroke="#1a62a6" stroke-width="1.5"/>
-      <text x="1150" y="685" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Portão · o Revisor confere antes de avançar</text>
+      <rect x="263" y="674" width="28" height="14" rx="3" fill="#ffffff" stroke="#1a62a6" stroke-width="1"/>
+      <text x="299" y="685" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Equipe · gestor de projeto, tráfego ou designer</text>
+      <rect x="592" y="674" width="28" height="14" rx="3" fill="rgba(11,59,69,0.06)" stroke="#3f5f66" stroke-width="1"/>
+      <text x="628" y="685" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Agente executor</text>
+      <rect x="749" y="674" width="28" height="14" rx="3" fill="rgba(11,127,118,0.12)" stroke="#0b7f76" stroke-width="1"/>
+      <text x="785" y="685" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Ficha do cliente · base dos próximos atos</text>
+      <rect x="1046" y="674" width="28" height="14" rx="3" fill="#ffffff" stroke="#1a62a6" stroke-width="1.5"/>
+      <text x="1082" y="685" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Portão · o Revisor confere antes de avançar</text>
     </svg>
       </div>
     </section>
     <section class="view" id="etapas">
       <h1>Mapa de tarefas, ato por ato</h1>
-      <p class="lede">Cada ato se abre nas mesmas tarefas do fluxo, marcadas por quem executa: o cliente, o gestor de projeto ou um agente. As tarefas de agente são as candidatas a virar skills.</p>
+      <p class="lede">Cada ato se abre nas mesmas tarefas do fluxo, marcadas por quem executa: o cliente, a equipe ou um agente. As tarefas de agente são as candidatas a virar skills.</p>
       <div class="diagram-container">
-    <svg viewBox="0 0 1440 760" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="onboarding-mapa-mental-title onboarding-mapa-mental-desc">
-      <title id="onboarding-mapa-mental-title">Onboarding de clientes — Brid2</title>
-      <desc id="onboarding-mapa-mental-desc">Mapa mental do onboarding de clientes do Brid2: seis atos ao redor do centro, cada um com suas tarefas marcadas como cliente, gestor de projeto ou agente.</desc>
-      <defs>
-        <pattern id="onboarding-mapa-mental-dots" width="22" height="22" patternUnits="userSpaceOnUse">
-          <circle cx="1" cy="1" r="0.9" fill="rgba(11,59,69,0.10)"/>
-        </pattern>
-      </defs>
+    <svg viewBox="0 0 1440 760" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="onboarding-mapa-title onboarding-mapa-desc">
+      <title id="onboarding-mapa-title">Mapa de tarefas — Onboarding de clientes — Brid2</title>
+      <desc id="onboarding-mapa-desc">Mapa mental de onboarding de clientes da Brid2: seis atos ao redor do centro, cada um com suas tarefas marcadas como cliente, equipe ou agente.</desc>
+      <defs><pattern id="onboarding-mapa-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="rgba(11,59,69,0.10)"/></pattern></defs>
       <rect width="100%" height="100%" fill="#f3f8f8"/>
-      <rect width="100%" height="100%" fill="url(#onboarding-mapa-mental-dots)" opacity="0.55"/>
+      <rect width="100%" height="100%" fill="url(#onboarding-mapa-dots)" opacity="0.55"/>
       <path d="M620,346 L584,346 Q576,346 576,338 L576,154 Q576,146 568,146 L532,146" fill="none" stroke="#6a8b91" stroke-width="1.25"/>
       <line x1="356" y1="146" x2="330" y2="146" stroke="#6a8b91" stroke-width="1.25"/>
       <line x1="330" y1="58" x2="330" y2="234" stroke="#6a8b91" stroke-width="1.25"/>
@@ -470,27 +468,27 @@
       <text x="720" y="380" fill="#9fe3dc" font-size="8.5" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.18em">BRID2</text>
       <line x1="24" y1="716" x2="1416" y2="716" stroke="rgba(11,59,69,0.10)" stroke-width="0.8"/>
       <text x="24" y="740" fill="#3f5f66" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGENDA</text>
-      <rect x="160" y="730" width="28" height="14" rx="3" fill="#ffffff" stroke="#0b3b45" stroke-width="1"/>
-      <text x="196" y="741" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Ação do cliente</text>
-      <rect x="390" y="730" width="28" height="14" rx="3" fill="#ffffff" stroke="#1a62a6" stroke-width="1"/>
-      <text x="426" y="741" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Equipe · gestor, tráfego ou designer</text>
-      <rect x="620" y="730" width="28" height="14" rx="3" fill="rgba(11,59,69,0.06)" stroke="#3f5f66" stroke-width="1"/>
-      <text x="656" y="741" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Delegável a um agente</text>
-      <rect x="850" y="730" width="28" height="14" rx="3" fill="rgba(11,127,118,0.12)" stroke="#0b7f76" stroke-width="1"/>
-      <text x="886" y="741" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Ponto-chave · a ficha alimenta os outros agentes</text>
+      <rect x="124" y="730" width="28" height="14" rx="3" fill="#ffffff" stroke="#0b3b45" stroke-width="1"/>
+      <text x="160" y="741" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Ação do cliente</text>
+      <rect x="295" y="730" width="28" height="14" rx="3" fill="#ffffff" stroke="#1a62a6" stroke-width="1"/>
+      <text x="331" y="741" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Equipe · gestor de projeto, tráfego ou designer</text>
+      <rect x="638" y="730" width="28" height="14" rx="3" fill="rgba(11,59,69,0.06)" stroke="#3f5f66" stroke-width="1"/>
+      <text x="674" y="741" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Delegável a um agente</text>
+      <rect x="841" y="730" width="28" height="14" rx="3" fill="rgba(11,127,118,0.12)" stroke="#0b7f76" stroke-width="1"/>
+      <text x="877" y="741" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Ponto-chave · ficha do cliente alimenta os agentes</text>
     </svg>
       </div>
     </section>
     <section class="view" id="agentes">
       <h1>Quem pensa, quem executa, quem confere</h1>
-      <p class="lede">O orquestrador planeja e distribui, três executores fazem as tarefas de agente, e o revisor, fora dessa cadeia, confere cada entrega e avisa o gestor de projeto. Todos trabalham a partir da ficha do cliente.</p>
+      <p class="lede">O orquestrador planeja e distribui, os executores fazem as tarefas de agente, e o revisor, fora dessa cadeia, confere cada entrega e avisa o gestor. Todos trabalham a partir de: ficha do cliente.</p>
       <div class="diagram-container">
-    <svg viewBox="0 0 1440 696" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="onboarding-mapa-mental-agentes-title onboarding-mapa-mental-agentes-desc">
-      <title id="onboarding-mapa-mental-agentes-title">Hierarquia de agentes — Brid2</title>
-      <desc id="onboarding-mapa-mental-agentes-desc">Hierarquia dos agentes do onboarding: o gestor de projeto no topo com a equipe (designer e gestor de tráfego) ao lado, o orquestrador que planeja, três executores com suas tarefas e um revisor à parte que confere as entregas e avisa o gestor, todos lendo a ficha do cliente.</desc>
-      <defs><pattern id="onboarding-mapa-mental-agentes-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="rgba(11,59,69,0.10)"/></pattern></defs>
+    <svg viewBox="0 0 1440 696" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="onboarding-agentes-title onboarding-agentes-desc">
+      <title id="onboarding-agentes-title">Hierarquia de agentes — Onboarding de clientes — Brid2</title>
+      <desc id="onboarding-agentes-desc">Hierarquia de agentes de onboarding de clientes da Brid2: gestor de projeto no topo com a equipe ao lado, o orquestrador que planeja, 3 executor(es) com suas tarefas e um revisor à parte que confere as entregas, todos lendo ficha do cliente.</desc>
+      <defs><pattern id="onboarding-agentes-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="rgba(11,59,69,0.10)"/></pattern></defs>
       <rect width="100%" height="100%" fill="#f3f8f8"/>
-      <rect width="100%" height="100%" fill="url(#onboarding-mapa-mental-agentes-dots)" opacity="0.55"/>
+      <rect width="100%" height="100%" fill="url(#onboarding-agentes-dots)" opacity="0.55"/>
       <path d="M568,60 L620,60" fill="none" stroke="#6a8b91" stroke-width="1.25"/>
       <path d="M226,422 L242,422" fill="none" stroke="#6a8b91" stroke-width="1.25"/>
       <path d="M226,466 L242,466" fill="none" stroke="#6a8b91" stroke-width="1.25"/>
@@ -507,7 +505,7 @@
       <path d="M720,96 L720,144" fill="none" stroke="#6a8b91" stroke-width="1.25"/>
       <path d="M464,184 L600,184" fill="none" stroke="#0b7f76" stroke-width="1.25" stroke-dasharray="5,4"/>
       <path d="M660,224 L660,248 Q660,256 652,256 L326,256 Q318,256 318,264 L318,300" fill="none" stroke="#6a8b91" stroke-width="1.25"/>
-      <path d="M708,224 L708,264 Q708,272 700,272 L594,272 Q586,272 586,280 L586,300" fill="none" stroke="#6a8b91" stroke-width="1.25"/>
+      <path d="M720,224 L720,264 Q720,272 712,272 L594,272 Q586,272 586,280 L586,300" fill="none" stroke="#6a8b91" stroke-width="1.25"/>
       <path d="M780,224 L780,248 Q780,256 788,256 L846,256 Q854,256 854,264 L854,300" fill="none" stroke="#6a8b91" stroke-width="1.25"/>
       <path d="M1256,300 L1256,68 Q1256,60 1248,60 L820,60" fill="none" stroke="#1a62a6" stroke-width="1.25"/>
       <rect x="620" y="24" width="200" height="72" rx="6" fill="#f3f8f8"/>
@@ -593,10 +591,10 @@
       <text x="76" y="672" fill="#3f5f66" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGENDA</text>
       <rect x="176" y="662" width="28" height="14" rx="3" fill="rgba(11,59,69,0.06)" stroke="#3f5f66" stroke-width="1"/>
       <text x="212" y="673" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Executor · faz o trabalho</text>
-      <rect x="416" y="662" width="28" height="14" rx="3" fill="#ffffff" stroke="#1a62a6" stroke-width="1"/>
-      <text x="452" y="673" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Revisor · confere e avisa, fora da cadeia dos executores</text>
-      <rect x="842" y="662" width="28" height="14" rx="3" fill="rgba(11,127,118,0.12)" stroke="#0b7f76" stroke-width="1"/>
-      <text x="878" y="673" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Ficha do cliente · base de todos</text>
+      <rect x="401" y="662" width="28" height="14" rx="3" fill="#ffffff" stroke="#1a62a6" stroke-width="1"/>
+      <text x="437" y="673" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Revisor · confere e avisa, fora da cadeia dos executores</text>
+      <rect x="793" y="662" width="28" height="14" rx="3" fill="rgba(11,127,118,0.12)" stroke="#0b7f76" stroke-width="1"/>
+      <text x="829" y="673" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Ficha do cliente · base de todos</text>
     </svg>
       </div>
     </section>
@@ -604,7 +602,7 @@
   <script>{
     document.documentElement.classList.add('js');
     const ids=['fluxo','etapas','agentes'];
-    const show=()=>{const h=location.hash.slice(1);const v=ids.includes(h)?h:'fluxo';
+    const show=()=>{const hh=location.hash.slice(1);const v=ids.includes(hh)?hh:'fluxo';
       document.querySelectorAll('section.view').forEach(s=>s.classList.toggle('on',s.id===v));
       document.querySelectorAll('.tabs a').forEach(a=>{if(a.dataset.v===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});};
     window.addEventListener('hashchange',()=>{show();window.scrollTo(0,0);}); show();

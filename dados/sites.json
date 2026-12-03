@@ -1,0 +1,227 @@
+{
+  "processo": "Sites e landing pages",
+  "atos": [
+    {
+      "ato": 1,
+      "nome": "Escopo",
+      "descricao": "o que vamos construir",
+      "passos": [
+        {
+          "id": "1.1",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Reunião de escopo"
+        },
+        {
+          "id": "1.2",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Define páginas e objetivo"
+        },
+        {
+          "id": "1.3",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Envia proposta e prazo"
+        },
+        {
+          "id": "1.4",
+          "responsavel": "Cliente",
+          "tipo": "cliente",
+          "tarefa": "Aprova o escopo"
+        }
+      ],
+      "portao": "Escopo aprovado"
+    },
+    {
+      "ato": 2,
+      "nome": "Conteúdo",
+      "descricao": "textos e estrutura",
+      "passos": [
+        {
+          "id": "2.1",
+          "responsavel": "Cliente",
+          "tipo": "cliente",
+          "tarefa": "Envia textos, fotos e logos"
+        },
+        {
+          "id": "2.2",
+          "responsavel": "Agente Conteúdo",
+          "tipo": "agente",
+          "tarefa": "Organiza o material"
+        },
+        {
+          "id": "2.3",
+          "responsavel": "Agente Conteúdo",
+          "tipo": "agente",
+          "tarefa": "Monta o mapa de conteúdo"
+        },
+        {
+          "id": "2.4",
+          "responsavel": "Agente Conteúdo",
+          "tipo": "agente",
+          "tarefa": "Escreve a copy das seções"
+        },
+        {
+          "id": "2.5",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Revisa o conteúdo"
+        }
+      ],
+      "portao": "Conteúdo fechado"
+    },
+    {
+      "ato": 3,
+      "nome": "Design",
+      "descricao": "layout da página",
+      "passos": [
+        {
+          "id": "3.1",
+          "responsavel": "Agente Design",
+          "tipo": "agente",
+          "tarefa": "Cria o layout da página"
+        },
+        {
+          "id": "3.2",
+          "responsavel": "Designer",
+          "tipo": "humano",
+          "tarefa": "Ajusta a identidade visual"
+        },
+        {
+          "id": "3.3",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Apresenta o layout"
+        },
+        {
+          "id": "3.4",
+          "responsavel": "Cliente",
+          "tipo": "cliente",
+          "tarefa": "Aprova o layout"
+        }
+      ],
+      "portao": "Layout aprovado"
+    },
+    {
+      "ato": 4,
+      "nome": "Desenvolvimento",
+      "descricao": "código e integrações",
+      "passos": [
+        {
+          "id": "4.1",
+          "responsavel": "Agente Desenvolvimento",
+          "tipo": "agente",
+          "tarefa": "Desenvolve a página"
+        },
+        {
+          "id": "4.2",
+          "responsavel": "Agente Desenvolvimento",
+          "tipo": "agente",
+          "tarefa": "Adapta para celular"
+        },
+        {
+          "id": "4.3",
+          "responsavel": "Agente Desenvolvimento",
+          "tipo": "agente",
+          "tarefa": "SEO básico e velocidade"
+        },
+        {
+          "id": "4.4",
+          "responsavel": "Agente Desenvolvimento",
+          "tipo": "agente",
+          "tarefa": "Liga formulário e WhatsApp"
+        },
+        {
+          "id": "4.5",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Testa em celular e desktop"
+        }
+      ],
+      "portao": "Página funcionando"
+    },
+    {
+      "ato": 5,
+      "nome": "Aprovação",
+      "descricao": "ajustes finais",
+      "passos": [
+        {
+          "id": "5.1",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Envia o link de prévia"
+        },
+        {
+          "id": "5.2",
+          "responsavel": "Cliente",
+          "tipo": "cliente",
+          "tarefa": "Pede os ajustes"
+        },
+        {
+          "id": "5.3",
+          "responsavel": "Agente Desenvolvimento",
+          "tipo": "agente",
+          "tarefa": "Aplica os ajustes"
+        },
+        {
+          "id": "5.4",
+          "responsavel": "Cliente",
+          "tipo": "cliente",
+          "tarefa": "Aprova a página"
+        }
+      ],
+      "portao": "Página aprovada"
+    },
+    {
+      "ato": 6,
+      "nome": "Publicação",
+      "descricao": "no ar e medindo",
+      "passos": [
+        {
+          "id": "6.1",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Configura domínio e hosting"
+        },
+        {
+          "id": "6.2",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Instala pixel e Analytics"
+        },
+        {
+          "id": "6.3",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Publica o site"
+        },
+        {
+          "id": "6.4",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Entrega acessos ao cliente"
+        }
+      ],
+      "portao": "Site no ar e medindo"
+    }
+  ],
+  "base": "Mapa de conteúdo",
+  "executores": {
+    "Conteúdo": [
+      "Organiza o material",
+      "Monta o mapa de conteúdo",
+      "Escreve a copy das seções"
+    ],
+    "Design": [
+      "Cria o layout da página"
+    ],
+    "Desenvolvimento": [
+      "Desenvolve a página",
+      "Adapta para celular",
+      "SEO básico e velocidade",
+      "Liga formulário e WhatsApp",
+      "Aplica os ajustes"
+    ]
+  }
+}
