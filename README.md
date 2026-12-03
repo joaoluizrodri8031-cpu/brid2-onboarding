@@ -2,7 +2,9 @@
 
 Escopo do processo de onboarding: o fluxo em atos, o mapa de tarefas e a hierarquia de agentes que executa cada parte.
 
-Abra `index.html` no navegador para ver as três telas interativas. As imagens estão em `imagens/` e a estrutura em `dados/onboarding.json`.
+**Página interativa:** https://joaoluizrodri8031-cpu.github.io/brid2-onboarding/
+
+As imagens estão em `imagens/` e a estrutura em `dados/onboarding.json`.
 
 ![Fluxo em atos](imagens/1-fluxo-em-atos.png)
 
@@ -17,8 +19,8 @@ Cada ato só avança quando o **Revisor** confere o portão no fim dele.
 | 1.1 | Gestor de projeto | Envia a proposta |
 | 1.2 | Cliente | Assina o contrato |
 | 1.3 | Cliente | Faz o pagamento |
-| 1.4 | Agente Operações | Cria pasta e subpastas |
-| 1.5 | Agente Operações | Ativa o cliente na base |
+| 1.4 | Gestor de projeto | Cria pasta e subpastas |
+| 1.5 | Gestor de projeto | Ativa o cliente na base |
 
 **Portão:** Cliente ativo na base
 
@@ -29,9 +31,9 @@ Cada ato só avança quando o **Revisor** confere o portão no fim dele.
 | 2.1 | Gestor de projeto | Manda as boas-vindas |
 | 2.2 | Gestor de projeto | Cria o grupo no WhatsApp |
 | 2.3 | Cliente | Envia acessos e logos |
-| 2.4 | Agente Operações | Confere os acessos |
+| 2.4 | Gestor de projeto | Call para validar acessos |
 
-**Portão:** Acessos completos
+**Portão:** Acessos testados e validados
 
 ### Ato 3 — Briefing
 
@@ -50,8 +52,10 @@ Cada ato só avança quando o **Revisor** confere o portão no fim dele.
 |---|---|---|
 | 4.1 | Agente Inteligência | Pesquisa concorrentes |
 | 4.2 | Agente Inteligência | Audita o perfil atual |
-| 4.3 | Gestor de projeto | Conduz o kickoff |
-| 4.4 | Cliente | Valida as informações |
+| 4.3 | Agente Inteligência | Análise SWOT e estratégia |
+| 4.4 | Gestor de projeto + Gestor de tráfego | Valida a análise |
+| 4.5 | Gestor de projeto | Conduz o kickoff |
+| 4.6 | Cliente | Valida as informações |
 
 **Portão:** Ficha validada
 
@@ -82,15 +86,16 @@ Cada ato só avança quando o **Revisor** confere o portão no fim dele.
 ![Hierarquia de agentes](imagens/3-hierarquia-de-agentes.png)
 
 - **Gestor de projeto** — decide, aprova e fala com o cliente. Nenhum agente fala direto com o cliente.
-- **Designer** — equipe humana; produz as peças.
+- **Equipe** — designer (produz as peças) e gestor de tráfego (valida a análise da imersão com o gestor de projeto).
 - **Orquestrador** (pensa) — planeja o trabalho e distribui as tarefas aos executores.
 - **Executores** (fazem):
-  - **Operações**: Cria pasta e subpastas; Ativa o cliente na base; Confere os acessos
-  - **Inteligência**: Gera a ficha do cliente; Lista lacunas p/ o kickoff; Pesquisa concorrentes; Audita o perfil atual
+  - **Inteligência**: Gera a ficha do cliente; Lista lacunas p/ o kickoff; Pesquisa concorrentes; Audita o perfil atual; Análise SWOT e estratégia
   - **Estrategista**: Rascunha a estratégia; Define posicionamento e tom
   - **Conteúdo**: Gera o calendário editorial; Escreve legendas e roteiros
 - **Revisor** (confere e avisa) — fora da cadeia dos executores: confere cada entrega contra o checklist, monitora prazos no ClickUp e devolve ao executor ou avisa o gestor.
 - **Ficha do cliente** — gerada no passo 3.3 a partir do briefing; fonte única que todos os agentes leem.
+
+Tarefas que exigem acesso a contas do cliente (pastas, base de dados, logins e códigos de verificação) ficam com a equipe humana.
 
 ## Mapa de tarefas
 

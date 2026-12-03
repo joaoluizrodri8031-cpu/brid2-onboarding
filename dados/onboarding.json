@@ -8,27 +8,32 @@
       "passos": [
         {
           "id": "1.1",
-          "responsavel": "GESTOR DE PROJETO",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
           "tarefa": "Envia a proposta"
         },
         {
           "id": "1.2",
-          "responsavel": "CLIENTE",
+          "responsavel": "Cliente",
+          "tipo": "humano",
           "tarefa": "Assina o contrato"
         },
         {
           "id": "1.3",
-          "responsavel": "CLIENTE",
+          "responsavel": "Cliente",
+          "tipo": "humano",
           "tarefa": "Faz o pagamento"
         },
         {
           "id": "1.4",
-          "responsavel": "OPERAÇÕES",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
           "tarefa": "Cria pasta e subpastas"
         },
         {
           "id": "1.5",
-          "responsavel": "OPERAÇÕES",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
           "tarefa": "Ativa o cliente na base"
         }
       ],
@@ -41,26 +46,30 @@
       "passos": [
         {
           "id": "2.1",
-          "responsavel": "GESTOR DE PROJETO",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
           "tarefa": "Manda as boas-vindas"
         },
         {
           "id": "2.2",
-          "responsavel": "GESTOR DE PROJETO",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
           "tarefa": "Cria o grupo no WhatsApp"
         },
         {
           "id": "2.3",
-          "responsavel": "CLIENTE",
+          "responsavel": "Cliente",
+          "tipo": "humano",
           "tarefa": "Envia acessos e logos"
         },
         {
           "id": "2.4",
-          "responsavel": "OPERAÇÕES",
-          "tarefa": "Confere os acessos"
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Call para validar acessos"
         }
       ],
-      "portao": "Acessos completos"
+      "portao": "Acessos testados e validados"
     },
     {
       "ato": 3,
@@ -69,22 +78,26 @@
       "passos": [
         {
           "id": "3.1",
-          "responsavel": "GESTOR DE PROJETO",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
           "tarefa": "Envia o link do formulário"
         },
         {
           "id": "3.2",
-          "responsavel": "CLIENTE",
+          "responsavel": "Cliente",
+          "tipo": "humano",
           "tarefa": "Preenche o briefing"
         },
         {
           "id": "3.3",
-          "responsavel": "INTELIGÊNCIA",
+          "responsavel": "Agente Inteligência",
+          "tipo": "agente",
           "tarefa": "Gera a ficha do cliente"
         },
         {
           "id": "3.4",
-          "responsavel": "INTELIGÊNCIA",
+          "responsavel": "Agente Inteligência",
+          "tipo": "agente",
           "tarefa": "Lista lacunas p/ o kickoff"
         }
       ],
@@ -97,22 +110,38 @@
       "passos": [
         {
           "id": "4.1",
-          "responsavel": "INTELIGÊNCIA",
+          "responsavel": "Agente Inteligência",
+          "tipo": "agente",
           "tarefa": "Pesquisa concorrentes"
         },
         {
           "id": "4.2",
-          "responsavel": "INTELIGÊNCIA",
+          "responsavel": "Agente Inteligência",
+          "tipo": "agente",
           "tarefa": "Audita o perfil atual"
         },
         {
           "id": "4.3",
-          "responsavel": "GESTOR DE PROJETO",
-          "tarefa": "Conduz o kickoff"
+          "responsavel": "Agente Inteligência",
+          "tipo": "agente",
+          "tarefa": "Análise SWOT e estratégia"
         },
         {
           "id": "4.4",
-          "responsavel": "CLIENTE",
+          "responsavel": "Gestor de projeto + Gestor de tráfego",
+          "tipo": "humano",
+          "tarefa": "Valida a análise"
+        },
+        {
+          "id": "4.5",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Conduz o kickoff"
+        },
+        {
+          "id": "4.6",
+          "responsavel": "Cliente",
+          "tipo": "humano",
           "tarefa": "Valida as informações"
         }
       ],
@@ -125,22 +154,26 @@
       "passos": [
         {
           "id": "5.1",
-          "responsavel": "ESTRATEGISTA",
+          "responsavel": "Agente Estrategista",
+          "tipo": "agente",
           "tarefa": "Rascunha a estratégia"
         },
         {
           "id": "5.2",
-          "responsavel": "ESTRATEGISTA",
+          "responsavel": "Agente Estrategista",
+          "tipo": "agente",
           "tarefa": "Define posicionamento e tom"
         },
         {
           "id": "5.3",
-          "responsavel": "GESTOR DE PROJETO",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
           "tarefa": "Apresenta a estratégia"
         },
         {
           "id": "5.4",
-          "responsavel": "CLIENTE",
+          "responsavel": "Cliente",
+          "tipo": "humano",
           "tarefa": "Aprova o posicionamento"
         }
       ],
@@ -153,22 +186,26 @@
       "passos": [
         {
           "id": "6.1",
-          "responsavel": "CONTEÚDO",
+          "responsavel": "Agente Conteúdo",
+          "tipo": "agente",
           "tarefa": "Gera o calendário editorial"
         },
         {
           "id": "6.2",
-          "responsavel": "CONTEÚDO",
+          "responsavel": "Agente Conteúdo",
+          "tipo": "agente",
           "tarefa": "Escreve legendas e roteiros"
         },
         {
           "id": "6.3",
-          "responsavel": "DESIGNER",
+          "responsavel": "Designer",
+          "tipo": "humano",
           "tarefa": "Produz as peças"
         },
         {
           "id": "6.4",
-          "responsavel": "CLIENTE",
+          "responsavel": "Cliente",
+          "tipo": "humano",
           "tarefa": "Aprova os materiais"
         }
       ],
@@ -177,20 +214,19 @@
   ],
   "hierarquia": {
     "gestor_de_projeto": "Decide, aprova e fala com o cliente",
-    "designer": "Produz as peças",
+    "equipe": {
+      "designer": "Produz as peças",
+      "gestor_de_trafego": "Valida a análise da imersão junto com o gestor de projeto"
+    },
     "orquestrador": "Planeja e distribui as tarefas aos executores",
     "ficha_do_cliente": "Fonte única lida por todos os agentes",
     "executores": {
-      "Operações": [
-        "Cria pasta e subpastas",
-        "Ativa o cliente na base",
-        "Confere os acessos"
-      ],
       "Inteligência": [
         "Gera a ficha do cliente",
         "Lista lacunas p/ o kickoff",
         "Pesquisa concorrentes",
-        "Audita o perfil atual"
+        "Audita o perfil atual",
+        "Análise SWOT e estratégia"
       ],
       "Estrategista": [
         "Rascunha a estratégia",
