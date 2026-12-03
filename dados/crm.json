@@ -1,0 +1,67 @@
+{
+  "processo": "Configuração de CRM",
+  "atos": [
+    {
+      "ato": 1,
+      "nome": "Conta",
+      "descricao": "criação no Tayon",
+      "passos": [
+        {
+          "id": "1.1",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Envia link de criação"
+        },
+        {
+          "id": "1.2",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Confirma criação da conta"
+        }
+      ],
+      "portao": "Conta criada"
+    },
+    {
+      "ato": 2,
+      "nome": "Configuração",
+      "descricao": "estágios e funis",
+      "passos": [
+        {
+          "id": "2.1",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Estágios, TAGs e qualidades"
+        },
+        {
+          "id": "2.2",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Subdomínio de cada funil"
+        },
+        {
+          "id": "2.3",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Configuração dos funis"
+        }
+      ],
+      "portao": "Funis configurados"
+    },
+    {
+      "ato": 3,
+      "nome": "Validação",
+      "descricao": "teste final",
+      "passos": [
+        {
+          "id": "3.1",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Validação do CRM"
+        }
+      ],
+      "portao": "CRM validado"
+    }
+  ],
+  "base": "Card do cliente",
+  "executores": {}
+}

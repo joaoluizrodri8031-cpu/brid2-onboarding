@@ -1,0 +1,91 @@
+{
+  "processo": "Onboarding de social media",
+  "atos": [
+    {
+      "ato": 1,
+      "nome": "Preparação",
+      "descricao": "perfis e ferramentas",
+      "passos": [
+        {
+          "id": "1.1",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Auditoria dos perfis"
+        },
+        {
+          "id": "1.2",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Cadastro no MLabs"
+        }
+      ],
+      "portao": "Perfis prontos"
+    },
+    {
+      "ato": 2,
+      "nome": "Planejamento",
+      "descricao": "calendário e IDV",
+      "passos": [
+        {
+          "id": "2.1",
+          "responsavel": "Agente Conteúdo",
+          "tipo": "agente",
+          "tarefa": "Calendário editorial inicial"
+        },
+        {
+          "id": "2.2",
+          "responsavel": "Designer",
+          "tipo": "humano",
+          "tarefa": "Padrão de IDV e design"
+        }
+      ],
+      "portao": "Calendário e IDV prontos"
+    },
+    {
+      "ato": 3,
+      "nome": "Aprovação",
+      "descricao": "interna e cliente",
+      "passos": [
+        {
+          "id": "3.1",
+          "responsavel": "Equipe",
+          "tipo": "humano",
+          "tarefa": "Aprova calendário e IDV"
+        },
+        {
+          "id": "3.2",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Call de aprovação c/ cliente"
+        }
+      ],
+      "portao": "Aprovado pelo cliente"
+    },
+    {
+      "ato": 4,
+      "nome": "Produção",
+      "descricao": "primeiras postagens",
+      "passos": [
+        {
+          "id": "4.1",
+          "responsavel": "Designer",
+          "tipo": "humano",
+          "tarefa": "Produção de peças"
+        },
+        {
+          "id": "4.2",
+          "responsavel": "Cliente",
+          "tipo": "cliente",
+          "tarefa": "Aprova primeiras postagens"
+        }
+      ],
+      "portao": "Primeiras postagens aprovadas"
+    }
+  ],
+  "base": "Card do cliente",
+  "executores": {
+    "Conteúdo": [
+      "Calendário editorial inicial"
+    ]
+  }
+}

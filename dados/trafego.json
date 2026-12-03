@@ -1,34 +1,40 @@
 {
-  "processo": "Tráfego pago",
+  "processo": "Onboarding de tráfego pago",
   "atos": [
     {
       "ato": 1,
-      "nome": "Diagnóstico",
-      "descricao": "objetivo e contas",
+      "nome": "Contas e rastreio",
+      "descricao": "acessos e conversões",
       "passos": [
         {
           "id": "1.1",
           "responsavel": "Gestor de tráfego",
           "tipo": "humano",
-          "tarefa": "Reunião de objetivo e verba"
+          "tarefa": "Validação de acessos"
         },
         {
           "id": "1.2",
-          "responsavel": "Cliente",
-          "tipo": "cliente",
-          "tarefa": "Libera as contas de anúncio"
+          "responsavel": "Gestor de tráfego",
+          "tipo": "humano",
+          "tarefa": "Auditoria das contas"
         },
         {
           "id": "1.3",
           "responsavel": "Gestor de tráfego",
           "tipo": "humano",
-          "tarefa": "Valida acessos e pixel"
+          "tarefa": "Validação de pixels"
         },
         {
           "id": "1.4",
           "responsavel": "Gestor de tráfego",
           "tipo": "humano",
-          "tarefa": "Configura as conversões"
+          "tarefa": "Configura conversões"
+        },
+        {
+          "id": "1.5",
+          "responsavel": "Gestor de tráfego",
+          "tipo": "humano",
+          "tarefa": "Configura CRM e funil"
         }
       ],
       "portao": "Contas e rastreio prontos"
@@ -36,172 +42,73 @@
     {
       "ato": 2,
       "nome": "Públicos",
-      "descricao": "quem vamos atingir",
+      "descricao": "objetivo e audiência",
       "passos": [
         {
           "id": "2.1",
-          "responsavel": "Agente Públicos",
-          "tipo": "agente",
-          "tarefa": "Lê a ficha do cliente"
+          "responsavel": "Gestor de tráfego",
+          "tipo": "humano",
+          "tarefa": "Confirma objetivos e verbas"
         },
         {
           "id": "2.2",
           "responsavel": "Agente Públicos",
           "tipo": "agente",
-          "tarefa": "Gera personas e interesses"
+          "tarefa": "Gera personas e públicos"
         },
         {
           "id": "2.3",
           "responsavel": "Agente Públicos",
           "tipo": "agente",
-          "tarefa": "Monta os públicos"
-        },
-        {
-          "id": "2.4",
-          "responsavel": "Agente Públicos",
-          "tipo": "agente",
           "tarefa": "Sugere exclusões"
         },
         {
-          "id": "2.5",
+          "id": "2.4",
           "responsavel": "Gestor de tráfego",
           "tipo": "humano",
-          "tarefa": "Valida os públicos"
+          "tarefa": "Revisão final do público"
         }
       ],
       "portao": "Públicos aprovados"
     },
     {
       "ato": 3,
-      "nome": "Planejamento",
-      "descricao": "estrutura e verba",
+      "nome": "Lançamento",
+      "descricao": "criativos e campanhas",
       "passos": [
         {
           "id": "3.1",
           "responsavel": "Gestor de tráfego",
           "tipo": "humano",
-          "tarefa": "Define a estrutura"
+          "tarefa": "Solicita os criativos"
         },
         {
           "id": "3.2",
-          "responsavel": "Gestor de tráfego",
-          "tipo": "humano",
-          "tarefa": "Distribui a verba"
+          "responsavel": "Cliente",
+          "tipo": "cliente",
+          "tarefa": "Aprova criativos no grupo"
         },
         {
           "id": "3.3",
-          "responsavel": "Gestor de projeto",
-          "tipo": "humano",
-          "tarefa": "Apresenta o plano"
-        },
-        {
-          "id": "3.4",
-          "responsavel": "Cliente",
-          "tipo": "cliente",
-          "tarefa": "Aprova o plano"
-        }
-      ],
-      "portao": "Plano aprovado"
-    },
-    {
-      "ato": 4,
-      "nome": "Criativos",
-      "descricao": "anúncios",
-      "passos": [
-        {
-          "id": "4.1",
-          "responsavel": "Gestor de tráfego",
-          "tipo": "humano",
-          "tarefa": "Define ângulos dos anúncios"
-        },
-        {
-          "id": "4.2",
-          "responsavel": "Designer",
-          "tipo": "humano",
-          "tarefa": "Produz os criativos"
-        },
-        {
-          "id": "4.3",
-          "responsavel": "Gestor de tráfego",
-          "tipo": "humano",
-          "tarefa": "Escreve os textos"
-        },
-        {
-          "id": "4.4",
-          "responsavel": "Cliente",
-          "tipo": "cliente",
-          "tarefa": "Aprova os criativos"
-        }
-      ],
-      "portao": "Criativos aprovados"
-    },
-    {
-      "ato": 5,
-      "nome": "Lançamento",
-      "descricao": "campanhas no ar",
-      "passos": [
-        {
-          "id": "5.1",
           "responsavel": "Gestor de tráfego",
           "tipo": "humano",
           "tarefa": "Sobe as campanhas"
         },
         {
-          "id": "5.2",
+          "id": "3.4",
           "responsavel": "Gestor de tráfego",
           "tipo": "humano",
           "tarefa": "Confere o rastreamento"
-        },
-        {
-          "id": "5.3",
-          "responsavel": "Gestor de tráfego",
-          "tipo": "humano",
-          "tarefa": "Acompanha as 72h iniciais"
         }
       ],
-      "portao": "Campanhas estáveis"
-    },
-    {
-      "ato": 6,
-      "nome": "Otimização",
-      "descricao": "rotina mensal",
-      "passos": [
-        {
-          "id": "6.1",
-          "responsavel": "Gestor de tráfego",
-          "tipo": "humano",
-          "tarefa": "Analisa os resultados"
-        },
-        {
-          "id": "6.2",
-          "responsavel": "Agente Públicos",
-          "tipo": "agente",
-          "tarefa": "Sugere novos públicos"
-        },
-        {
-          "id": "6.3",
-          "responsavel": "Gestor de tráfego",
-          "tipo": "humano",
-          "tarefa": "Otimiza as campanhas"
-        },
-        {
-          "id": "6.4",
-          "responsavel": "Gestor de projeto",
-          "tipo": "humano",
-          "tarefa": "Relatório ao cliente"
-        }
-      ],
-      "portao": "Rotina de otimização"
+      "portao": "Campanhas no ar"
     }
   ],
-  "base": "Ficha do cliente",
+  "base": "Card do cliente",
   "executores": {
     "Públicos": [
-      "Lê a ficha do cliente",
-      "Gera personas e interesses",
-      "Monta os públicos",
-      "Sugere exclusões",
-      "Sugere novos públicos"
+      "Gera personas e públicos",
+      "Sugere exclusões"
     ]
   }
 }

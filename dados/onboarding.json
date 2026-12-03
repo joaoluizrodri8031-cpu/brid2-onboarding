@@ -1,43 +1,55 @@
 {
-  "cliente": "Brid2",
+  "processo": "Onboarding de clientes",
   "atos": [
     {
       "ato": 1,
       "nome": "Fechamento",
-      "descricao": "contrato e pagamento",
+      "descricao": "contrato e cadastros",
       "passos": [
         {
           "id": "1.1",
-          "responsavel": "Gestor de projeto",
-          "tipo": "humano",
-          "tarefa": "Envia a proposta"
+          "responsavel": "Cliente",
+          "tipo": "cliente",
+          "tarefa": "Assinatura do contrato"
         },
         {
           "id": "1.2",
           "responsavel": "Cliente",
-          "tipo": "humano",
-          "tarefa": "Assina o contrato"
+          "tipo": "cliente",
+          "tarefa": "Pagamento inicial"
         },
         {
           "id": "1.3",
-          "responsavel": "Cliente",
+          "responsavel": "Gestor de projeto",
           "tipo": "humano",
-          "tarefa": "Faz o pagamento"
+          "tarefa": "Criação de pasta"
         },
         {
           "id": "1.4",
           "responsavel": "Gestor de projeto",
           "tipo": "humano",
-          "tarefa": "Cria pasta e subpastas"
+          "tarefa": "Cadastro do cliente no WS"
         },
         {
           "id": "1.5",
           "responsavel": "Gestor de projeto",
           "tipo": "humano",
-          "tarefa": "Ativa o cliente na base"
+          "tarefa": "Card em Documentação"
+        },
+        {
+          "id": "1.6",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Cadastro na cobrança"
+        },
+        {
+          "id": "1.7",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Cria o grupo no WhatsApp"
         }
       ],
-      "portao": "Cliente ativo na base"
+      "portao": "Cliente cadastrado e no grupo"
     },
     {
       "ato": 2,
@@ -48,199 +60,123 @@
           "id": "2.1",
           "responsavel": "Gestor de projeto",
           "tipo": "humano",
-          "tarefa": "Manda as boas-vindas"
+          "tarefa": "Recepção no grupo"
         },
         {
           "id": "2.2",
           "responsavel": "Gestor de projeto",
           "tipo": "humano",
-          "tarefa": "Cria o grupo no WhatsApp"
+          "tarefa": "Solicita acessos e IDV"
         },
         {
           "id": "2.3",
-          "responsavel": "Cliente",
-          "tipo": "humano",
-          "tarefa": "Envia acessos e logos"
-        },
-        {
-          "id": "2.4",
           "responsavel": "Gestor de projeto",
           "tipo": "humano",
-          "tarefa": "Call para validar acessos"
+          "tarefa": "Valida acessos (call)"
         }
       ],
-      "portao": "Acessos testados e validados"
+      "portao": "Acessos validados"
     },
     {
       "ato": 3,
       "nome": "Briefing",
-      "descricao": "formulário do site",
+      "descricao": "formulário e card",
       "passos": [
         {
           "id": "3.1",
           "responsavel": "Gestor de projeto",
           "tipo": "humano",
-          "tarefa": "Envia o link do formulário"
+          "tarefa": "Envia o link do briefing"
         },
         {
           "id": "3.2",
-          "responsavel": "Cliente",
-          "tipo": "humano",
-          "tarefa": "Preenche o briefing"
+          "responsavel": "Agente Inteligência",
+          "tipo": "agente",
+          "tarefa": "Validação do briefing"
         },
         {
           "id": "3.3",
-          "responsavel": "Agente Inteligência",
-          "tipo": "agente",
-          "tarefa": "Gera a ficha do cliente"
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Salva briefing na pasta"
         },
         {
           "id": "3.4",
+          "responsavel": "Gestor de projeto",
+          "tipo": "humano",
+          "tarefa": "Completa o card do cliente"
+        },
+        {
+          "id": "3.5",
           "responsavel": "Agente Inteligência",
           "tipo": "agente",
-          "tarefa": "Lista lacunas p/ o kickoff"
+          "tarefa": "Lista lacunas p/ kickoff"
         }
       ],
-      "portao": "Ficha do cliente pronta"
+      "portao": "Card do cliente completo"
     },
     {
       "ato": 4,
-      "nome": "Imersão",
-      "descricao": "conhecer o negócio",
+      "nome": "Imersão e estratégia",
+      "descricao": "análise e kickoff",
       "passos": [
         {
           "id": "4.1",
           "responsavel": "Agente Inteligência",
           "tipo": "agente",
-          "tarefa": "Pesquisa concorrentes"
+          "tarefa": "Pesquisa de concorrentes"
         },
         {
           "id": "4.2",
           "responsavel": "Agente Inteligência",
           "tipo": "agente",
-          "tarefa": "Audita o perfil atual"
+          "tarefa": "Auditoria de perfis"
         },
         {
           "id": "4.3",
           "responsavel": "Agente Inteligência",
           "tipo": "agente",
-          "tarefa": "Análise SWOT e estratégia"
+          "tarefa": "Análise SWOT"
         },
         {
           "id": "4.4",
-          "responsavel": "Gestor de projeto + Gestor de tráfego",
-          "tipo": "humano",
-          "tarefa": "Valida a análise"
+          "responsavel": "Agente Estrategista",
+          "tipo": "agente",
+          "tarefa": "Estratégia"
         },
         {
           "id": "4.5",
-          "responsavel": "Gestor de projeto",
+          "responsavel": "Equipe",
           "tipo": "humano",
-          "tarefa": "Conduz o kickoff"
+          "tarefa": "Valida análise e estratégia"
         },
         {
           "id": "4.6",
-          "responsavel": "Cliente",
-          "tipo": "humano",
-          "tarefa": "Valida as informações"
-        }
-      ],
-      "portao": "Ficha validada"
-    },
-    {
-      "ato": 5,
-      "nome": "Estratégia",
-      "descricao": "posicionamento e tom",
-      "passos": [
-        {
-          "id": "5.1",
-          "responsavel": "Agente Estrategista",
-          "tipo": "agente",
-          "tarefa": "Rascunha a estratégia"
-        },
-        {
-          "id": "5.2",
-          "responsavel": "Agente Estrategista",
-          "tipo": "agente",
-          "tarefa": "Define posicionamento e tom"
-        },
-        {
-          "id": "5.3",
           "responsavel": "Gestor de projeto",
           "tipo": "humano",
-          "tarefa": "Apresenta a estratégia"
+          "tarefa": "Agenda o kickoff"
         },
         {
-          "id": "5.4",
-          "responsavel": "Cliente",
+          "id": "4.7",
+          "responsavel": "Gestor de projeto",
           "tipo": "humano",
-          "tarefa": "Aprova o posicionamento"
+          "tarefa": "Kickoff efetuado"
         }
       ],
-      "portao": "Posicionamento aprovado"
-    },
-    {
-      "ato": 6,
-      "nome": "Primeiro mês",
-      "descricao": "entrada na rotina",
-      "passos": [
-        {
-          "id": "6.1",
-          "responsavel": "Agente Conteúdo",
-          "tipo": "agente",
-          "tarefa": "Gera o calendário editorial"
-        },
-        {
-          "id": "6.2",
-          "responsavel": "Agente Conteúdo",
-          "tipo": "agente",
-          "tarefa": "Escreve legendas e roteiros"
-        },
-        {
-          "id": "6.3",
-          "responsavel": "Designer",
-          "tipo": "humano",
-          "tarefa": "Produz as peças"
-        },
-        {
-          "id": "6.4",
-          "responsavel": "Cliente",
-          "tipo": "humano",
-          "tarefa": "Aprova os materiais"
-        }
-      ],
-      "portao": "Entra na rotina mensal"
+      "portao": "Kickoff realizado"
     }
   ],
-  "hierarquia": {
-    "gestor_de_projeto": "Decide, aprova e fala com o cliente",
-    "equipe": {
-      "designer": "Produz as peças",
-      "gestor_de_trafego": "Valida a análise da imersão junto com o gestor de projeto"
-    },
-    "orquestrador": "Planeja e distribui as tarefas aos executores",
-    "ficha_do_cliente": "Fonte única lida por todos os agentes",
-    "executores": {
-      "Inteligência": [
-        "Gera a ficha do cliente",
-        "Lista lacunas p/ o kickoff",
-        "Pesquisa concorrentes",
-        "Audita o perfil atual",
-        "Análise SWOT e estratégia"
-      ],
-      "Estrategista": [
-        "Rascunha a estratégia",
-        "Define posicionamento e tom"
-      ],
-      "Conteúdo": [
-        "Gera o calendário editorial",
-        "Escreve legendas e roteiros"
-      ]
-    },
-    "revisor": [
-      "Confere contra o checklist",
-      "Monitora prazos no ClickUp",
-      "Devolve ou avisa o gestor"
+  "base": "Card do cliente",
+  "executores": {
+    "Inteligência": [
+      "Validação do briefing",
+      "Lista lacunas p/ kickoff",
+      "Pesquisa de concorrentes",
+      "Auditoria de perfis",
+      "Análise SWOT"
+    ],
+    "Estrategista": [
+      "Estratégia"
     ]
   }
 }

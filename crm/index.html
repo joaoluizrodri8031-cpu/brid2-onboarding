@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Configuração de CRM — Brid2</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --paper:#f3f8f8; --ink:#0b3b45; --muted:#3f5f66; --accent:#0b7f76; --blue:#1a62a6; }
+    body { font-family:'Inter',system-ui,sans-serif; background:var(--paper); color:var(--ink); min-height:100vh; padding:2.5rem 2rem 3rem; }
+    .frame { max-width:1440px; margin:0 auto; }
+    .procs { display:flex; flex-wrap:wrap; gap:4px 20px; margin-bottom:1.75rem; padding-bottom:0.9rem; border-bottom:1px solid rgba(11,59,69,0.14); align-items:baseline; }
+    .procs strong { font-weight:800; margin-right:8px; }
+    .procs a { font-size:0.9rem; font-weight:600; color:var(--muted); text-decoration:none; padding:6px 0; border-bottom:2px solid transparent; }
+    .procs a[aria-current="page"] { color:var(--ink); border-bottom-color:var(--accent); }
+    .eyebrow { font-family:'Geist Mono',ui-monospace,monospace; font-size:0.66rem; font-weight:500; letter-spacing:0.18em; text-transform:uppercase; color:var(--blue); margin-bottom:0.5rem; }
+    h1 { font-weight:800; font-size:clamp(1.5rem,2.4vw + 0.75rem,2rem); letter-spacing:-0.02em; line-height:1.15; margin-bottom:0.5rem; }
+    .lede { font-size:0.9rem; color:var(--muted); margin-bottom:1.5rem; max-width:75ch; }
+    .tabs { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:1.75rem; }
+    .tabs a { font:600 0.85rem 'Inter',sans-serif; color:var(--muted); text-decoration:none; padding:0.6rem 1rem; border:1px solid rgba(11,59,69,0.18); border-radius:6px; min-height:44px; display:inline-flex; align-items:center; }
+    .tabs a[aria-current="page"] { background:var(--ink); color:#fff; border-color:var(--ink); }
+    .js section.view { display:none; } .js section.view.on { display:block; }
+    section.view + section.view { margin-top:3rem; }
+    .diagram-container { width:100%; overflow-x:auto; }
+    svg { width:100%; min-width:1440px; display:block; }
+    @media print { .diagram-container { overflow-x:visible; } svg { min-width:0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <nav class="procs"><strong>Brid2 · Processos</strong><a href="../">Onboarding</a><a href="../social/">Social media</a><a href="../trafego/">Tráfego pago</a><a href="../crm/" aria-current="page">CRM</a><a href="../sites/">Sites e LPs</a></nav>
+    <p class="eyebrow">Configuração de CRM</p>
+    <nav class="tabs">
+      <a href="#fluxo" data-v="fluxo">1 · Fluxo em atos</a>
+      <a href="#etapas" data-v="etapas">2 · Mapa de tarefas</a>
+    </nav>
+    <section class="view" id="fluxo">
+      <h1>Configuração de CRM em 3 atos</h1>
+      <p class="lede">Leia da esquerda para a direita e de cima para baixo: cada ato tem seus passos em ordem, com o responsável de cada um. Um ato só termina quando o Revisor confere o portão no fim da coluna; aí o fluxo segue para o próximo. O cliente cria a conta pelo link iniciar.tayon.ai.</p>
+      <div class="diagram-container">
+    <svg viewBox="0 0 1440 492" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="crm-fluxo-title crm-fluxo-desc">
+      <title id="crm-fluxo-title">Configuração de CRM em 3 atos — Brid2</title>
+      <desc id="crm-fluxo-desc">Fluxo de configuração de crm da Brid2 em atos sequenciais, cada um com seus passos em ordem, o responsável de cada passo e um portão conferido pelo revisor antes de seguir ao próximo ato.</desc>
+      <defs><pattern id="crm-fluxo-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="rgba(11,59,69,0.10)"/></pattern><marker id="crm-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="context-stroke" stroke-width="1.6"/></marker></defs>
+      <rect width="100%" height="100%" fill="#f3f8f8"/>
+      <rect width="100%" height="100%" fill="url(#crm-fluxo-dots)" opacity="0.55"/>
+      <path d="M492,88 L492,118" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#crm-arrow)"/>
+      <path d="M492,172 L492,190" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#crm-arrow)"/>
+      <path d="M492,244 L492,342" fill="none" stroke="#1a62a6" stroke-width="1.25" marker-end="url(#crm-arrow)"/>
+      <path d="M592,376 L598,376 Q606,376 606,368 L606,64 Q606,56 614,56 L618,56" fill="none" stroke="#0b3b45" stroke-width="1.25" marker-end="url(#crm-arrow)"/>
+      <path d="M720,88 L720,118" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#crm-arrow)"/>
+      <path d="M720,172 L720,190" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#crm-arrow)"/>
+      <path d="M720,244 L720,262" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#crm-arrow)"/>
+      <path d="M720,316 L720,342" fill="none" stroke="#1a62a6" stroke-width="1.25" marker-end="url(#crm-arrow)"/>
+      <path d="M820,376 L826,376 Q834,376 834,368 L834,64 Q834,56 842,56 L846,56" fill="none" stroke="#0b3b45" stroke-width="1.25" marker-end="url(#crm-arrow)"/>
+      <path d="M948,88 L948,118" fill="none" stroke="#6a8b91" stroke-width="1.25" marker-end="url(#crm-arrow)"/>
+      <path d="M948,172 L948,342" fill="none" stroke="#1a62a6" stroke-width="1.25" marker-end="url(#crm-arrow)"/>
+      <rect x="392" y="24" width="200" height="64" rx="6" fill="#0b3b45"/>
+      <text x="492" y="48" fill="#9fe3dc" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.16em">ATO 1</text>
+      <text x="492" y="70" fill="#ffffff" font-size="15" font-weight="700" font-family="'Inter', sans-serif" text-anchor="middle">Conta</text>
+      <rect x="392" y="120" width="200" height="52" rx="4" fill="#f3f8f8"/>
+      <rect x="392" y="120" width="200" height="52" rx="4" fill="#ffffff" stroke="#1a62a6" stroke-width="1"/>
+      <text x="404" y="139" fill="#1a62a6" font-size="7.5" font-family="'Geist Mono', monospace" font-weight="500" letter-spacing="0.08em">1.1  GESTOR DE PROJETO</text>
+      <text x="404" y="158" fill="#0b3b45" font-size="11" font-weight="500" font-family="'Inter', sans-serif">Envia link de criação</text>
+      <rect x="392" y="192" width="200" height="52" rx="4" fill="#f3f8f8"/>
+      <rect x="392" y="192" width="200" height="52" rx="4" fill="#ffffff" stroke="#1a62a6" stroke-width="1"/>
+      <text x="404" y="211" fill="#1a62a6" font-size="7.5" font-family="'Geist Mono', monospace" font-weight="500" letter-spacing="0.08em">1.2  GESTOR DE PROJETO</text>
+      <text x="404" y="230" fill="#0b3b45" font-size="11" font-weight="500" font-family="'Inter', sans-serif">Confirma criação da conta</text>
+      <rect x="392" y="344" width="200" height="64" rx="6" fill="#ffffff" stroke="#1a62a6" stroke-width="1.5"/>
+      <text x="492" y="366" fill="#1a62a6" font-size="7.5" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.12em">REVISOR CONFERE · AVANÇA QUANDO</text>
+      <text x="492" y="388" fill="#0b3b45" font-size="11.5" font-weight="700" font-family="'Inter', sans-serif" text-anchor="middle">Conta criada</text>
+      <rect x="620" y="24" width="200" height="64" rx="6" fill="#0b3b45"/>
+      <text x="720" y="48" fill="#9fe3dc" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.16em">ATO 2</text>
+      <text x="720" y="70" fill="#ffffff" font-size="15" font-weight="700" font-family="'Inter', sans-serif" text-anchor="middle">Configuração</text>
+      <rect x="620" y="120" width="200" height="52" rx="4" fill="#f3f8f8"/>
+      <rect x="620" y="120" width="200" height="52" rx="4" fill="#ffffff" stroke="#1a62a6" stroke-width="1"/>
+      <text x="632" y="139" fill="#1a62a6" font-size="7.5" font-family="'Geist Mono', monospace" font-weight="500" letter-spacing="0.08em">2.1  GESTOR DE PROJETO</text>
+      <text x="632" y="158" fill="#0b3b45" font-size="11" font-weight="500" font-family="'Inter', sans-serif">Estágios, TAGs e qualidades</text>
+      <rect x="620" y="192" width="200" height="52" rx="4" fill="#f3f8f8"/>
+      <rect x="620" y="192" width="200" height="52" rx="4" fill="#ffffff" stroke="#1a62a6" stroke-width="1"/>
+      <text x="632" y="211" fill="#1a62a6" font-size="7.5" font-family="'Geist Mono', monospace" font-weight="500" letter-spacing="0.08em">2.2  GESTOR DE PROJETO</text>
+      <text x="632" y="230" fill="#0b3b45" font-size="11" font-weight="500" font-family="'Inter', sans-serif">Subdomínio de cada funil</text>
+      <rect x="620" y="264" width="200" height="52" rx="4" fill="#f3f8f8"/>
+      <rect x="620" y="264" width="200" height="52" rx="4" fill="#ffffff" stroke="#1a62a6" stroke-width="1"/>
+      <text x="632" y="283" fill="#1a62a6" font-size="7.5" font-family="'Geist Mono', monospace" font-weight="500" letter-spacing="0.08em">2.3  GESTOR DE PROJETO</text>
+      <text x="632" y="302" fill="#0b3b45" font-size="11" font-weight="500" font-family="'Inter', sans-serif">Configuração dos funis</text>
+      <rect x="620" y="344" width="200" height="64" rx="6" fill="#ffffff" stroke="#1a62a6" stroke-width="1.5"/>
+      <text x="720" y="366" fill="#1a62a6" font-size="7.5" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.12em">REVISOR CONFERE · AVANÇA QUANDO</text>
+      <text x="720" y="388" fill="#0b3b45" font-size="11.5" font-weight="700" font-family="'Inter', sans-serif" text-anchor="middle">Funis configurados</text>
+      <rect x="848" y="24" width="200" height="64" rx="6" fill="#0b3b45"/>
+      <text x="948" y="48" fill="#9fe3dc" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.16em">ATO 3</text>
+      <text x="948" y="70" fill="#ffffff" font-size="15" font-weight="700" font-family="'Inter', sans-serif" text-anchor="middle">Validação</text>
+      <rect x="848" y="120" width="200" height="52" rx="4" fill="#f3f8f8"/>
+      <rect x="848" y="120" width="200" height="52" rx="4" fill="#ffffff" stroke="#1a62a6" stroke-width="1"/>
+      <text x="860" y="139" fill="#1a62a6" font-size="7.5" font-family="'Geist Mono', monospace" font-weight="500" letter-spacing="0.08em">3.1  GESTOR DE PROJETO</text>
+      <text x="860" y="158" fill="#0b3b45" font-size="11" font-weight="500" font-family="'Inter', sans-serif">Validação do CRM</text>
+      <rect x="848" y="344" width="200" height="64" rx="6" fill="#ffffff" stroke="#1a62a6" stroke-width="1.5"/>
+      <text x="948" y="366" fill="#1a62a6" font-size="7.5" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.12em">REVISOR CONFERE · AVANÇA QUANDO</text>
+      <text x="948" y="388" fill="#0b3b45" font-size="11.5" font-weight="700" font-family="'Inter', sans-serif" text-anchor="middle">CRM validado</text>
+      <line x1="50" y1="444" x2="1390" y2="444" stroke="rgba(11,59,69,0.10)" stroke-width="0.8"/>
+      <text x="50" y="468" fill="#3f5f66" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGENDA</text>
+      <rect x="150" y="458" width="28" height="14" rx="3" fill="#ffffff" stroke="#0b3b45" stroke-width="1"/>
+      <text x="186" y="469" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Cliente</text>
+      <rect x="263" y="458" width="28" height="14" rx="3" fill="#ffffff" stroke="#1a62a6" stroke-width="1"/>
+      <text x="299" y="469" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Equipe Brid2 · gestor de projeto</text>
+      <rect x="511" y="458" width="28" height="14" rx="3" fill="#ffffff" stroke="#1a62a6" stroke-width="1.5"/>
+      <text x="547" y="469" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Portão · o Revisor confere antes de avançar</text>
+    </svg>
+      </div>
+    </section>
+    <section class="view" id="etapas">
+      <h1>Mapa de tarefas, ato por ato</h1>
+      <p class="lede">Cada ato se abre nas mesmas tarefas do fluxo, marcadas por quem executa: o cliente, a equipe ou um agente. As tarefas de agente são as candidatas a virar skills.</p>
+      <div class="diagram-container">
+    <svg viewBox="0 0 1440 344" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="crm-mapa-title crm-mapa-desc">
+      <title id="crm-mapa-title">Mapa de tarefas — Configuração de CRM — Brid2</title>
+      <desc id="crm-mapa-desc">Mapa mental de configuração de crm da Brid2: 3 atos ao redor do centro, cada um com suas tarefas marcadas como cliente, equipe ou agente.</desc>
+      <defs><pattern id="crm-mapa-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="rgba(11,59,69,0.10)"/></pattern></defs>
+      <rect width="100%" height="100%" fill="#f3f8f8"/>
+      <rect width="100%" height="100%" fill="url(#crm-mapa-dots)" opacity="0.55"/>
+      <path d="M620,144 L600,144 Q592,144 592,136 L592,88 Q592,80 584,80 L532,80" fill="none" stroke="#6a8b91" stroke-width="1.25"/>
+      <line x1="356" y1="80" x2="330" y2="80" stroke="#6a8b91" stroke-width="1.25"/>
+      <line x1="330" y1="58" x2="330" y2="102" stroke="#6a8b91" stroke-width="1.25"/>
+      <line x1="330" y1="58" x2="304" y2="58" stroke="#6a8b91" stroke-width="1.25"/>
+      <line x1="330" y1="102" x2="304" y2="102" stroke="#6a8b91" stroke-width="1.25"/>
+      <path d="M620,168 L600,168 Q592,168 592,176 L592,202 Q592,210 584,210 L532,210" fill="none" stroke="#6a8b91" stroke-width="1.25"/>
+      <line x1="356" y1="210" x2="330" y2="210" stroke="#6a8b91" stroke-width="1.25"/>
+      <line x1="330" y1="166" x2="330" y2="254" stroke="#6a8b91" stroke-width="1.25"/>
+      <line x1="330" y1="166" x2="304" y2="166" stroke="#6a8b91" stroke-width="1.25"/>
+      <line x1="330" y1="210" x2="304" y2="210" stroke="#6a8b91" stroke-width="1.25"/>
+      <line x1="330" y1="254" x2="304" y2="254" stroke="#6a8b91" stroke-width="1.25"/>
+      <path d="M820,156 L840,156 Q848,156 848,148 L848,66 Q848,58 856,58 L908,58" fill="none" stroke="#6a8b91" stroke-width="1.25"/>
+      <line x1="1084" y1="58" x2="1110" y2="58" stroke="#6a8b91" stroke-width="1.25"/>
+      <line x1="1110" y1="58" x2="1110" y2="58" stroke="#6a8b91" stroke-width="1.25"/>
+      <line x1="1110" y1="58" x2="1136" y2="58" stroke="#6a8b91" stroke-width="1.25"/>
+      <rect x="24" y="40" width="280" height="36" rx="4" fill="#f3f8f8"/>
+      <rect x="24" y="40" width="280" height="36" rx="4" fill="#ffffff" stroke="#1a62a6" stroke-width="1"/>
+      <rect x="32" y="50" width="56" height="16" rx="2" fill="none" stroke="#1a62a6" stroke-width="0.8" opacity="0.7"/>
+      <text x="60" y="61" fill="#1a62a6" font-size="7.5" font-family="'Geist Mono', monospace" font-weight="500" text-anchor="middle" letter-spacing="0.08em">GESTOR</text>
+      <text x="96" y="62" fill="#0b3b45" font-size="11" font-weight="500" font-family="'Inter', sans-serif">Envia link de criação</text>
+      <rect x="24" y="84" width="280" height="36" rx="4" fill="#f3f8f8"/>
+      <rect x="24" y="84" width="280" height="36" rx="4" fill="#ffffff" stroke="#1a62a6" stroke-width="1"/>
+      <rect x="32" y="94" width="56" height="16" rx="2" fill="none" stroke="#1a62a6" stroke-width="0.8" opacity="0.7"/>
+      <text x="60" y="105" fill="#1a62a6" font-size="7.5" font-family="'Geist Mono', monospace" font-weight="500" text-anchor="middle" letter-spacing="0.08em">GESTOR</text>
+      <text x="96" y="106" fill="#0b3b45" font-size="11" font-weight="500" font-family="'Inter', sans-serif">Confirma criação da conta</text>
+      <rect x="356" y="40" width="176" height="80" rx="6" fill="#f3f8f8"/>
+      <rect x="356" y="40" width="176" height="80" rx="6" fill="#ffffff" stroke="#0b3b45" stroke-width="1.25"/>
+      <text x="444" y="64" fill="#1a62a6" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">ATO 1</text>
+      <text x="444" y="86" fill="#0b3b45" font-size="14" font-weight="700" font-family="'Inter', sans-serif" text-anchor="middle">Conta</text>
+      <text x="444" y="102" fill="#3f5f66" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">criação no Tayon</text>
+      <rect x="24" y="148" width="280" height="36" rx="4" fill="#f3f8f8"/>
+      <rect x="24" y="148" width="280" height="36" rx="4" fill="#ffffff" stroke="#1a62a6" stroke-width="1"/>
+      <rect x="32" y="158" width="56" height="16" rx="2" fill="none" stroke="#1a62a6" stroke-width="0.8" opacity="0.7"/>
+      <text x="60" y="169" fill="#1a62a6" font-size="7.5" font-family="'Geist Mono', monospace" font-weight="500" text-anchor="middle" letter-spacing="0.08em">GESTOR</text>
+      <text x="96" y="170" fill="#0b3b45" font-size="11" font-weight="500" font-family="'Inter', sans-serif">Estágios, TAGs e qualidades</text>
+      <rect x="24" y="192" width="280" height="36" rx="4" fill="#f3f8f8"/>
+      <rect x="24" y="192" width="280" height="36" rx="4" fill="#ffffff" stroke="#1a62a6" stroke-width="1"/>
+      <rect x="32" y="202" width="56" height="16" rx="2" fill="none" stroke="#1a62a6" stroke-width="0.8" opacity="0.7"/>
+      <text x="60" y="213" fill="#1a62a6" font-size="7.5" font-family="'Geist Mono', monospace" font-weight="500" text-anchor="middle" letter-spacing="0.08em">GESTOR</text>
+      <text x="96" y="214" fill="#0b3b45" font-size="11" font-weight="500" font-family="'Inter', sans-serif">Subdomínio de cada funil</text>
+      <rect x="24" y="236" width="280" height="36" rx="4" fill="#f3f8f8"/>
+      <rect x="24" y="236" width="280" height="36" rx="4" fill="#ffffff" stroke="#1a62a6" stroke-width="1"/>
+      <rect x="32" y="246" width="56" height="16" rx="2" fill="none" stroke="#1a62a6" stroke-width="0.8" opacity="0.7"/>
+      <text x="60" y="257" fill="#1a62a6" font-size="7.5" font-family="'Geist Mono', monospace" font-weight="500" text-anchor="middle" letter-spacing="0.08em">GESTOR</text>
+      <text x="96" y="258" fill="#0b3b45" font-size="11" font-weight="500" font-family="'Inter', sans-serif">Configuração dos funis</text>
+      <rect x="356" y="170" width="176" height="80" rx="6" fill="#f3f8f8"/>
+      <rect x="356" y="170" width="176" height="80" rx="6" fill="#ffffff" stroke="#0b3b45" stroke-width="1.25"/>
+      <text x="444" y="194" fill="#1a62a6" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">ATO 2</text>
+      <text x="444" y="216" fill="#0b3b45" font-size="14" font-weight="700" font-family="'Inter', sans-serif" text-anchor="middle">Configuração</text>
+      <text x="444" y="232" fill="#3f5f66" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">estágios e funis</text>
+      <rect x="1136" y="40" width="280" height="36" rx="4" fill="#f3f8f8"/>
+      <rect x="1136" y="40" width="280" height="36" rx="4" fill="#ffffff" stroke="#1a62a6" stroke-width="1"/>
+      <rect x="1144" y="50" width="56" height="16" rx="2" fill="none" stroke="#1a62a6" stroke-width="0.8" opacity="0.7"/>
+      <text x="1172" y="61" fill="#1a62a6" font-size="7.5" font-family="'Geist Mono', monospace" font-weight="500" text-anchor="middle" letter-spacing="0.08em">GESTOR</text>
+      <text x="1208" y="62" fill="#0b3b45" font-size="11" font-weight="500" font-family="'Inter', sans-serif">Validação do CRM</text>
+      <rect x="908" y="18" width="176" height="80" rx="6" fill="#f3f8f8"/>
+      <rect x="908" y="18" width="176" height="80" rx="6" fill="#ffffff" stroke="#0b3b45" stroke-width="1.25"/>
+      <text x="996" y="42" fill="#1a62a6" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">ATO 3</text>
+      <text x="996" y="64" fill="#0b3b45" font-size="14" font-weight="700" font-family="'Inter', sans-serif" text-anchor="middle">Validação</text>
+      <text x="996" y="80" fill="#3f5f66" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">teste final</text>
+      <rect x="620" y="120" width="200" height="72" rx="8" fill="#0b3b45"/>
+      <text x="720" y="152" fill="#ffffff" font-size="17" font-weight="800" font-family="'Inter', sans-serif" text-anchor="middle">CRM</text>
+      <text x="720" y="172" fill="#9fe3dc" font-size="8.5" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.18em">BRID2</text>
+      <line x1="24" y1="300" x2="1416" y2="300" stroke="rgba(11,59,69,0.10)" stroke-width="0.8"/>
+      <text x="24" y="324" fill="#3f5f66" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGENDA</text>
+      <rect x="124" y="314" width="28" height="14" rx="3" fill="#ffffff" stroke="#0b3b45" stroke-width="1"/>
+      <text x="160" y="325" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Ação do cliente</text>
+      <rect x="295" y="314" width="28" height="14" rx="3" fill="#ffffff" stroke="#1a62a6" stroke-width="1"/>
+      <text x="331" y="325" fill="#3f5f66" font-size="9.5" font-family="'Inter', sans-serif">Equipe Brid2 · gestor de projeto</text>
+    </svg>
+      </div>
+    </section>
+    <p class="lede">Este processo ainda não tem tarefas de agente: todos os passos são feitos pela equipe.</p>
+  </div>
+  <script>{
+    document.documentElement.classList.add('js');
+    const ids=[...document.querySelectorAll('section.view')].map(x=>x.id);
+    const show=()=>{const hh=location.hash.slice(1);const v=ids.includes(hh)?hh:'fluxo';
+      document.querySelectorAll('section.view').forEach(s=>s.classList.toggle('on',s.id===v));
+      document.querySelectorAll('.tabs a').forEach(a=>{if(a.dataset.v===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});};
+    window.addEventListener('hashchange',()=>{show();window.scrollTo(0,0);}); show();
+  }</script>
+</body>
+</html>

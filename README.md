@@ -1,116 +1,232 @@
-# Onboarding de clientes — Brid2
+# Processos Brid2
 
-Escopo do processo de onboarding: o fluxo em atos, o mapa de tarefas e a hierarquia de agentes que executa cada parte.
+Fluxos de trabalho da Brid2 organizados em atos, com o responsável de cada passo (cliente, equipe ou agente de IA) e a hierarquia de agentes que executa cada parte. Baseado no card modelo de onboarding do Workspace VX.
 
-**Página interativa:** https://joaoluizrodri8031-cpu.github.io/brid2-onboarding/
+| Processo | Página | Passos | Onde a IA entra |
+|---|---|---|---|
+| Onboarding de clientes | https://joaoluizrodri8031-cpu.github.io/brid2-onboarding/ | 22 | Inteligência (5), Estrategista (1) |
+| Onboarding de social media | https://joaoluizrodri8031-cpu.github.io/brid2-onboarding/social/ | 8 | Conteúdo (1) |
+| Onboarding de tráfego pago | https://joaoluizrodri8031-cpu.github.io/brid2-onboarding/trafego/ | 13 | Públicos (2) |
+| Configuração de CRM | https://joaoluizrodri8031-cpu.github.io/brid2-onboarding/crm/ | 6 | — |
+| Onboarding de sites e LPs | https://joaoluizrodri8031-cpu.github.io/brid2-onboarding/sites/ | 15 | Conteúdo (3), Desenvolvimento (1) |
 
-As imagens estão em `imagens/` e a estrutura em `dados/onboarding.json`.
+Cada página tem o fluxo em atos, o mapa de tarefas e a hierarquia de agentes. Os dados estruturados estão em `dados/` e as imagens em `imagens/`.
 
-![Fluxo em atos](imagens/1-fluxo-em-atos.png)
+**Regra de divisão:** o que exige acesso a contas, logins e códigos do cliente fica com a equipe; pesquisa, análise, texto e estrutura ficam com os agentes. Todo ato termina num portão conferido pelo Revisor.
 
-## Outros processos
+## Onboarding de clientes
 
-| Processo | Página | Onde a IA entra |
-|---|---|---|
-| Onboarding de clientes | https://joaoluizrodri8031-cpu.github.io/brid2-onboarding/ | Ficha do cliente, pesquisa, SWOT, estratégia, calendário e legendas |
-| Sites e landing pages | https://joaoluizrodri8031-cpu.github.io/brid2-onboarding/sites/ | Organiza o conteúdo, cria o layout e desenvolve a página |
-| Tráfego pago | https://joaoluizrodri8031-cpu.github.io/brid2-onboarding/trafego/ | Gera, refina e renova os públicos |
-
-Cada página tem as mesmas três telas (fluxo em atos, mapa de tarefas e hierarquia de agentes). Estrutura em `dados/sites.json` e `dados/trafego.json`; imagens em `imagens/sites-*.png` e `imagens/trafego-*.png`.
-
-![Sites e landing pages](imagens/sites-fluxo.png)
-
-![Tráfego pago](imagens/trafego-fluxo.png)
-
-## Fluxo em atos (onboarding)
-
-Cada ato só avança quando o **Revisor** confere o portão no fim dele.
+![Onboarding de clientes](imagens/onboarding-fluxo.png)
 
 ### Ato 1 — Fechamento
 
 | Passo | Responsável | Tarefa |
 |---|---|---|
-| 1.1 | Gestor de projeto | Envia a proposta |
-| 1.2 | Cliente | Assina o contrato |
-| 1.3 | Cliente | Faz o pagamento |
-| 1.4 | Gestor de projeto | Cria pasta e subpastas |
-| 1.5 | Gestor de projeto | Ativa o cliente na base |
+| 1.1 | Cliente | Assinatura do contrato |
+| 1.2 | Cliente | Pagamento inicial |
+| 1.3 | Gestor de projeto | Criação de pasta |
+| 1.4 | Gestor de projeto | Cadastro do cliente no WS |
+| 1.5 | Gestor de projeto | Card em Documentação |
+| 1.6 | Gestor de projeto | Cadastro na cobrança |
+| 1.7 | Gestor de projeto | Cria o grupo no WhatsApp |
 
-**Portão:** Cliente ativo na base
+**Portão:** Cliente cadastrado e no grupo
 
 ### Ato 2 — Boas-vindas
 
 | Passo | Responsável | Tarefa |
 |---|---|---|
-| 2.1 | Gestor de projeto | Manda as boas-vindas |
-| 2.2 | Gestor de projeto | Cria o grupo no WhatsApp |
-| 2.3 | Cliente | Envia acessos e logos |
-| 2.4 | Gestor de projeto | Call para validar acessos |
+| 2.1 | Gestor de projeto | Recepção no grupo |
+| 2.2 | Gestor de projeto | Solicita acessos e IDV |
+| 2.3 | Gestor de projeto | Valida acessos (call) |
 
-**Portão:** Acessos testados e validados
+**Portão:** Acessos validados
 
 ### Ato 3 — Briefing
 
 | Passo | Responsável | Tarefa |
 |---|---|---|
-| 3.1 | Gestor de projeto | Envia o link do formulário |
-| 3.2 | Cliente | Preenche o briefing |
-| 3.3 | Agente Inteligência | Gera a ficha do cliente |
-| 3.4 | Agente Inteligência | Lista lacunas p/ o kickoff |
+| 3.1 | Gestor de projeto | Envia o link do briefing |
+| 3.2 | Agente Inteligência | Validação do briefing |
+| 3.3 | Gestor de projeto | Salva briefing na pasta |
+| 3.4 | Gestor de projeto | Completa o card do cliente |
+| 3.5 | Agente Inteligência | Lista lacunas p/ kickoff |
 
-**Portão:** Ficha do cliente pronta
+**Portão:** Card do cliente completo
 
-### Ato 4 — Imersão
-
-| Passo | Responsável | Tarefa |
-|---|---|---|
-| 4.1 | Agente Inteligência | Pesquisa concorrentes |
-| 4.2 | Agente Inteligência | Audita o perfil atual |
-| 4.3 | Agente Inteligência | Análise SWOT e estratégia |
-| 4.4 | Gestor de projeto + Gestor de tráfego | Valida a análise |
-| 4.5 | Gestor de projeto | Conduz o kickoff |
-| 4.6 | Cliente | Valida as informações |
-
-**Portão:** Ficha validada
-
-### Ato 5 — Estratégia
+### Ato 4 — Imersão e estratégia
 
 | Passo | Responsável | Tarefa |
 |---|---|---|
-| 5.1 | Agente Estrategista | Rascunha a estratégia |
-| 5.2 | Agente Estrategista | Define posicionamento e tom |
-| 5.3 | Gestor de projeto | Apresenta a estratégia |
-| 5.4 | Cliente | Aprova o posicionamento |
+| 4.1 | Agente Inteligência | Pesquisa de concorrentes |
+| 4.2 | Agente Inteligência | Auditoria de perfis |
+| 4.3 | Agente Inteligência | Análise SWOT |
+| 4.4 | Agente Estrategista | Estratégia |
+| 4.5 | Equipe | Valida análise e estratégia |
+| 4.6 | Gestor de projeto | Agenda o kickoff |
+| 4.7 | Gestor de projeto | Kickoff efetuado |
 
-**Portão:** Posicionamento aprovado
+**Portão:** Kickoff realizado
 
-### Ato 6 — Primeiro mês
+## Onboarding de social media
+
+![Onboarding de social media](imagens/social-fluxo.png)
+
+### Ato 1 — Preparação
 
 | Passo | Responsável | Tarefa |
 |---|---|---|
-| 6.1 | Agente Conteúdo | Gera o calendário editorial |
-| 6.2 | Agente Conteúdo | Escreve legendas e roteiros |
-| 6.3 | Designer | Produz as peças |
-| 6.4 | Cliente | Aprova os materiais |
+| 1.1 | Gestor de projeto | Auditoria dos perfis |
+| 1.2 | Gestor de projeto | Cadastro no MLabs |
 
-**Portão:** Entra na rotina mensal
+**Portão:** Perfis prontos
 
-## Hierarquia de agentes
+### Ato 2 — Planejamento
 
-![Hierarquia de agentes](imagens/3-hierarquia-de-agentes.png)
+| Passo | Responsável | Tarefa |
+|---|---|---|
+| 2.1 | Agente Conteúdo | Calendário editorial inicial |
+| 2.2 | Designer | Padrão de IDV e design |
 
-- **Gestor de projeto** — decide, aprova e fala com o cliente. Nenhum agente fala direto com o cliente.
-- **Equipe** — designer (produz as peças) e gestor de tráfego (valida a análise da imersão com o gestor de projeto).
-- **Orquestrador** (pensa) — planeja o trabalho e distribui as tarefas aos executores.
-- **Executores** (fazem):
-  - **Inteligência**: Gera a ficha do cliente; Lista lacunas p/ o kickoff; Pesquisa concorrentes; Audita o perfil atual; Análise SWOT e estratégia
-  - **Estrategista**: Rascunha a estratégia; Define posicionamento e tom
-  - **Conteúdo**: Gera o calendário editorial; Escreve legendas e roteiros
-- **Revisor** (confere e avisa) — fora da cadeia dos executores: confere cada entrega contra o checklist, monitora prazos no ClickUp e devolve ao executor ou avisa o gestor.
-- **Ficha do cliente** — gerada no passo 3.3 a partir do briefing; fonte única que todos os agentes leem.
+**Portão:** Calendário e IDV prontos
 
-Tarefas que exigem acesso a contas do cliente (pastas, base de dados, logins e códigos de verificação) ficam com a equipe humana.
+### Ato 3 — Aprovação
 
-## Mapa de tarefas
+| Passo | Responsável | Tarefa |
+|---|---|---|
+| 3.1 | Equipe | Aprova calendário e IDV |
+| 3.2 | Gestor de projeto | Call de aprovação c/ cliente |
 
-![Mapa de tarefas](imagens/2-mapa-de-tarefas.png)
+**Portão:** Aprovado pelo cliente
+
+### Ato 4 — Produção
+
+| Passo | Responsável | Tarefa |
+|---|---|---|
+| 4.1 | Designer | Produção de peças |
+| 4.2 | Cliente | Aprova primeiras postagens |
+
+**Portão:** Primeiras postagens aprovadas
+
+## Onboarding de tráfego pago
+
+![Onboarding de tráfego pago](imagens/trafego-fluxo.png)
+
+### Ato 1 — Contas e rastreio
+
+| Passo | Responsável | Tarefa |
+|---|---|---|
+| 1.1 | Gestor de tráfego | Validação de acessos |
+| 1.2 | Gestor de tráfego | Auditoria das contas |
+| 1.3 | Gestor de tráfego | Validação de pixels |
+| 1.4 | Gestor de tráfego | Configura conversões |
+| 1.5 | Gestor de tráfego | Configura CRM e funil |
+
+**Portão:** Contas e rastreio prontos
+
+### Ato 2 — Públicos
+
+| Passo | Responsável | Tarefa |
+|---|---|---|
+| 2.1 | Gestor de tráfego | Confirma objetivos e verbas |
+| 2.2 | Agente Públicos | Gera personas e públicos |
+| 2.3 | Agente Públicos | Sugere exclusões |
+| 2.4 | Gestor de tráfego | Revisão final do público |
+
+**Portão:** Públicos aprovados
+
+### Ato 3 — Lançamento
+
+| Passo | Responsável | Tarefa |
+|---|---|---|
+| 3.1 | Gestor de tráfego | Solicita os criativos |
+| 3.2 | Cliente | Aprova criativos no grupo |
+| 3.3 | Gestor de tráfego | Sobe as campanhas |
+| 3.4 | Gestor de tráfego | Confere o rastreamento |
+
+**Portão:** Campanhas no ar
+
+## Configuração de CRM
+
+![Configuração de CRM](imagens/crm-fluxo.png)
+
+### Ato 1 — Conta
+
+| Passo | Responsável | Tarefa |
+|---|---|---|
+| 1.1 | Gestor de projeto | Envia link de criação |
+| 1.2 | Gestor de projeto | Confirma criação da conta |
+
+**Portão:** Conta criada
+
+### Ato 2 — Configuração
+
+| Passo | Responsável | Tarefa |
+|---|---|---|
+| 2.1 | Gestor de projeto | Estágios, TAGs e qualidades |
+| 2.2 | Gestor de projeto | Subdomínio de cada funil |
+| 2.3 | Gestor de projeto | Configuração dos funis |
+
+**Portão:** Funis configurados
+
+### Ato 3 — Validação
+
+| Passo | Responsável | Tarefa |
+|---|---|---|
+| 3.1 | Gestor de projeto | Validação do CRM |
+
+**Portão:** CRM validado
+
+## Onboarding de sites e LPs
+
+![Onboarding de sites e LPs](imagens/sites-fluxo.png)
+
+### Ato 1 — Conteúdo
+
+| Passo | Responsável | Tarefa |
+|---|---|---|
+| 1.1 | Agente Conteúdo | Análise do briefing |
+| 1.2 | Agente Conteúdo | Referências externas |
+| 1.3 | Agente Conteúdo | Estrutura e conteúdo |
+| 1.4 | Cliente | Aprovação com o cliente |
+| 1.5 | Gestor de projeto | Verifica material pendente |
+
+**Portão:** Conteúdo aprovado
+
+### Ato 2 — Preparação
+
+| Passo | Responsável | Tarefa |
+|---|---|---|
+| 2.1 | Gestor de projeto | Acesso e compra do domínio |
+| 2.2 | Gestor de projeto | Card para o webdesigner |
+
+**Portão:** Card do webdesigner pronto
+
+### Ato 3 — Construção
+
+| Passo | Responsável | Tarefa |
+|---|---|---|
+| 3.1 | Webdesigner | Versão online p/ aprovação |
+| 3.2 | Cliente | Validação com o cliente |
+
+**Portão:** Página validada
+
+### Ato 4 — Rastreamento
+
+| Passo | Responsável | Tarefa |
+|---|---|---|
+| 4.1 | Agente Desenvolvimento | TAGs globais e snippets |
+| 4.2 | Webdesigner | Scripts, pixels e CTAs |
+| 4.3 | Webdesigner | Script de UTM (CRM) |
+
+**Portão:** Rastreamento configurado
+
+### Ato 5 — Publicação
+
+| Passo | Responsável | Tarefa |
+|---|---|---|
+| 5.1 | Gestor de projeto | Teste em celular e desktop |
+| 5.2 | Webdesigner | Configura domínio/hosting |
+| 5.3 | Webdesigner | Publicação final |
+
+**Portão:** Site publicado
